@@ -76,6 +76,6 @@ public class SendEmail {
 
     public static void main(String[] args) {
         SendEmail correoTexto = new SendEmail();
-        correoTexto.mandarCorreo(); 
+        correoTexto.mandarCorreo();
     }
 }
